@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Task 6 Results – Advanced Statistics</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 40px; background: #f9f9f9; }
+h1, h2 { color: #2c3e50; }
+img { max-width: 100%; border: 1px solid #ccc; margin-top: 20px; }
+ul { line-height: 1.6; }
+</style>
+</head>
+<body>
+
+<h1>Task 6: Bayesian Estimation</h1>
+<p><strong>Mahakanth Sai Reddy Lakkireddy</strong> | Matriculation: 10249685</p>
+
+<h2>Given Parameters</h2>
+<ul>
+<li>ξ₁₇ = 1 (Normal likelihood)</li>
+<li>σ = 4.0</li>
+<li>Prior mean μ₀ = 12.0</li>
+<li>Prior variance τ₀² = 25.0</li>
+<li>Observed data = [14, 9, 11, 10, 15, 13]</li>
+</ul>
+
+<h2>Posterior Distribution</h2>
+<p>
+Using the conjugate Normal–Normal model, the posterior distribution of μ is:
+</p>
+<p><strong>μ | data ∼ Normal(12.0000, 2.4096)</strong></p>
+
+<h2>Interpretation</h2>
+<p>
+The posterior mean is a weighted average of the prior mean and the sample mean.
+The posterior variance is smaller than both the prior variance and the sampling
+variance, reflecting reduced uncertainty after observing data.
+</p>
+
+<h2>Visualization</h2>
+<img src="posterior_distribution.png">
+
+<h2>Tool Justification</h2>
+<p>
+All probability density functions were computed using
+<strong>scipy.stats.norm</strong>, a standard and reliable scientific library.
+</p>
+
+</body>
+</html>

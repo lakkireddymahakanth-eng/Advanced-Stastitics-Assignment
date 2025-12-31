@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 3 Results - Advanced Statistics</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f9f9f9; }
+        h1, h2 { color: #2c3e50; }
+        p, li { line-height: 1.6; }
+        .highlight { font-weight: bold; color: #e74c3c; }
+        img { max-width: 100%; margin: 20px 0; border: 1px solid #ddd; border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <h1>Task 3: Negative Binomial Distribution Visualization</h1>
+    <p><strong>Parameters:</strong> ξ₉ = 1, ξ₁₀ = [94, 33, 142, 1, 24]</p>
+    <p>Interpreted as: number of failures before <strong>94</strong> successes, with success probability <strong>p = 0.33</strong></p>
+    
+    <p class="highlight">Expectation: 190.8</p>
+    <p class="highlight">Median: 190</p>
+    
+    <h2>Displayed Range (P(k) ≥ 0.005)</h2>
+    <p>Range: k = 154 to 227 (74 points)</p>
+    <p>Minimum probability in range: 0.0051439</p>
+    <p>P(k = 153): 0.0049249319</p>
+    <p>P(k = 228): 0.0048522144</p>
+    
+    <h2>Probability Mass Function</h2>
+    <img src="nbinom_pmf.png" alt="Negative Binomial PMF Plot">
+    
+    <p><em>Calculations performed using scipy.stats.nbinom (trusted scientific computing library). The range shown includes all k where P(k) ≥ 0.5%, proving that probabilities outside this range are below 0.5%.</em></p>
+</body>
+</html>

@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Task 4 Results – Advanced Statistics</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 40px; background: #f9f9f9; }
+h1, h2 { color: #2c3e50; }
+img { max-width: 100%; border: 1px solid #ccc; margin-top: 20px; }
+ul { line-height: 1.6; }
+</style>
+</head>
+<body>
+
+<h1>Task 4: Hypothesis Test</h1>
+<p><strong>Mahakanth Sai Reddy Lakkireddy</strong> | Matriculation: 10249685</p>
+
+<h2>Given Parameters</h2>
+<ul>
+<li>ξ₁₁ = 848 g</li>
+<li>ξ₁₂ = 10.8 g</li>
+<li>ξ₁₃ = 1 (lower weights)</li>
+<li>ξ₁₄ = [870, 877, 810, 751, 859, 858, 738, 815, 905, 886]</li>
+<li>α = 0.05</li>
+</ul>
+
+<h2>Hypotheses</h2>
+<ul>
+<li>H₀: μ = 848 g</li>
+<li>H₁: μ &lt; 848 g</li>
+</ul>
+
+<h2>Test Results</h2>
+<ul>
+<li>Sample mean = 836.9000 g</li>
+<li>Z statistic = -3.2501</li>
+<li>Critical value = -1.6449</li>
+<li>P-value = 0.000577</li>
+</ul>
+
+<h2>Decision</h2>
+<p><strong>Reject H₀</strong></p>
+
+<h2>Conclusion</h2>
+<p>
+At the 5% significance level, there is
+<strong>sufficient</strong>
+evidence that the new production system produces
+<strong>lower hammer weights</strong>.
+</p>
+
+<h2>Visualization</h2>
+<img src="weight_distribution.png">
+
+<h2>Tool Justification</h2>
+<p>
+The normal distribution and critical values were computed using
+<strong>scipy.stats.norm</strong>, a trusted scientific computing library.
+</p>
+
+</body>
+</html>

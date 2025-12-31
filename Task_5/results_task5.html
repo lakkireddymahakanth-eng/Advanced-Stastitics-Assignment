@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 5 Results</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f9f9f9; }
+        h1, h2 { color: #2c3e50; }
+        pre { background: #eee; padding: 10px; border-radius: 5px; overflow-x: auto; }
+        img { max-width: 100%; margin: 20px 0; border: 1px solid #ddd; border-radius: 8px; }
+        .stat { font-weight: bold; color: #e74c3c; }
+    </style>
+</head>
+<body>
+    <h1>Task 5: Polynomial Regression (Degree 12)</h1>
+    <p><strong>ξ₁₅ = 0</strong> → Fit polynomial of degree 12 to data</p>
+    <p>Data: 26 points from ξ₁₆</p>
+    
+    <h2>Ordinary Least Squares (OLS)</h2>
+    <p class="stat">MSE: 4.38e+27</p>
+    <p>Note: OLS on high-degree polynomial with widely varying y magnitudes often leads to severe overfitting and numerical instability.</p>
+    
+    <h2>Ridge Regression (L2 regularization)</h2>
+    <p>Penalty parameter λ = 1e+06 (chosen to stabilize coefficients given extreme y scale)</p>
+    <p class="stat">MSE: 6.84e+32</p>
+    <p>Ridge shrinks coefficients, reducing overfitting at the cost of slight bias.</p>
+    
+    <h2>Fits Visualization</h2>
+    <p>Top: Full scale | Bottom: Zoomed (5th–95th percentile of y) for better pattern visibility</p>
+    <img src="polynomial_fits.png" alt="Polynomial Fits">
+    
+    <p><em>NumPy lstsq used for OLS, direct solve with (XᵀX + λI) for Ridge. Due to the extreme range in y (from 0 to ~10¹⁶), a relatively large λ was needed for stability. In practice, data scaling or cross-validation would refine λ.</em></p>
+</body>
+</html>
